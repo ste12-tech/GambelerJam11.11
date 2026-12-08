@@ -1,5 +1,58 @@
 [gd_scene format=3 uid="uid://c0nxdnua8em5q"]
 
+[ext_resource type="FontFile" uid="uid://jrsrepfg7qkl" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="1_83s16"]
+[ext_resource type="Script" uid="uid://dxf7sqpdihh5u" path="res://main_menu.gd" id="1_w7d22"]
+[ext_resource type="FontFile" uid="uid://dgnfsr16kaf6e" path="res://Assets/fonts/PixelOperator8.ttf" id="2_w7d22"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wked4"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1qqob"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_83s16"]
+bg_color = Color(0.34407574, 0.34407577, 0.3440756, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.34509805, 0.34509805, 0.34509805, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w7d22"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.7792914, 0.7792914, 0.7792913, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_tw4r6"]
+thickness = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dsrwk"]
+bg_color = Color(0.27352098, 0.603969, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wc2lj"]
+bg_color = Color(0.27352098, 0.603969, 1, 1)
+
 [node name="Main" type="Control" unique_id=837103913]
 layout_mode = 3
 anchors_preset = 15
@@ -7,8 +60,158 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_w7d22")
 
 [node name="Backround" type="Panel" parent="." unique_id=1528933011]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_wked4")
+
+[node name="Title" type="Label" parent="." unique_id=743046635]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.0
+offset_top = -188.0
+offset_right = 152.0
+offset_bottom = -124.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9712536, 0.5141855, 0.14850435, 1)
+theme_override_fonts/font = ExtResource("1_83s16")
+theme_override_font_sizes/font_size = 64
+text = "11.11"
+
+[node name="Buttons" type="BoxContainer" parent="." unique_id=2089604931]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -136.0
+offset_top = -48.0
+offset_right = 136.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+vertical = true
+
+[node name="StartGame" type="Button" parent="Buttons" unique_id=1469810045]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_w7d22")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1qqob")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_83s16")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w7d22")
+text = "StartGame"
+
+[node name="Settings" type="Button" parent="Buttons" unique_id=1229564315]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_w7d22")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1qqob")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_83s16")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w7d22")
+text = "Settings
+"
+
+[node name="Quit" type="Button" parent="Buttons" unique_id=918110346]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_w7d22")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1qqob")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_83s16")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w7d22")
+text = "Quit"
+
+[node name="SettingsPanel" type="Panel" parent="." unique_id=403897259]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -189.0
+offset_top = -145.5
+offset_right = 189.0
+offset_bottom = 145.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingLabel#" type="Label" parent="SettingsPanel" unique_id=1707302086]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -60.0
+offset_top = 9.5
+offset_right = 60.0
+offset_bottom = 32.5
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_83s16")
+text = "Settings"
+
+[node name="Volume" type="HSlider" parent="SettingsPanel" unique_id=2061260374]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 50.5
+offset_right = 209.0
+offset_bottom = 66.5
+theme_override_styles/slider = SubResource("StyleBoxLine_tw4r6")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_dsrwk")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_wc2lj")
+
+[node name="Exit" type="Button" parent="SettingsPanel" unique_id=937460259]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.5
+offset_top = -44.5
+offset_right = 18.5
+offset_bottom = -13.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "Exit
+"
+
+[node name="VolumeLabel" type="Label" parent="SettingsPanel" unique_id=1935447183]
+layout_mode = 0
+offset_left = 219.0
+offset_top = 45.5
+offset_right = 278.0
+offset_bottom = 68.5
+theme_override_fonts/font = ExtResource("2_w7d22")
+text = "Volume"
+
+[node name="CheckBox" type="CheckBox" parent="SettingsPanel" unique_id=1002481143]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 85.5
+offset_right = 53.0
+offset_bottom = 109.5
+theme_override_fonts/font = ExtResource("2_w7d22")
+text = "FullScreen
+"
+
+[connection signal="pressed" from="Buttons/StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="Buttons/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Buttons/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="SettingsPanel/Exit" to="." method="_on_exit_pressed"]

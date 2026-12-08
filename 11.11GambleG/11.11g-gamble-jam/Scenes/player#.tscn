@@ -303,6 +303,7 @@ size = Vector2(12.471407, 10.988173)
 size = Vector2(2, 2)
 
 [node name="Player#" type="Node2D" unique_id=736687138]
+z_index = 100
 scale = Vector2(0.75, 0.75)
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1070683875]

@@ -16,8 +16,11 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+		
+	if Input.is_action_just_pressed("Pause"):
+		get_tree().change_scene_to_file("res://mainMenu.tscn")
 
-		heart.position = area_2d.position + offset
+	heart.position = area_2d.position + offset
 	heart_2.position = area_2d.position + offset2
 	heart_3.position = area_2d.position + offset3
 	
