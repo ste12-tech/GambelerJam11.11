@@ -323,6 +323,7 @@ shape = SubResource("RectangleShape2D_ynmck")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=990083484]
 zoom = Vector2(4, 4)
+position_smoothing_enabled = true
 
 [node name="Heart" type="Sprite2D" parent="Player" unique_id=437480121]
 visibility_layer = 3

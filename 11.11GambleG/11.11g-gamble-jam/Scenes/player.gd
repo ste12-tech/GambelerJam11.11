@@ -15,7 +15,7 @@ var offset3 = Vector2(-8, 8)
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity += get_gravity() * delta * 1.5
 		
 	if Input.is_action_just_pressed("Pause"):
 		get_tree().change_scene_to_file("res://mainMenu.tscn")
