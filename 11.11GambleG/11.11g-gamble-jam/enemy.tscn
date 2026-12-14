@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c2h4wxqtb5e2d"]
 
 [ext_resource type="Texture2D" uid="uid://bt6174jm0183h" path="res://Assets/Assets/slime_green.png" id="1_4gyqm"]
+[ext_resource type="Script" uid="uid://d3p0ou3jbfj8h" path="res://enemy.gd" id="1_qi2p4"]
 [ext_resource type="PackedScene" uid="uid://6junfdmb5u4i" path="res://killzone.tscn" id="2_qi2p4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iifgy"]
@@ -35,7 +36,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_wujgv")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"Walk",
 "speed": 5.0
 }]
 
@@ -43,11 +44,14 @@ animations = [{
 size = Vector2(16, 15)
 
 [node name="Enemy" type="Node2D" unique_id=885564554]
+script = ExtResource("1_qi2p4")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1955579650]
 position = Vector2(0, -5)
 sprite_frames = SubResource("SpriteFrames_1ig2n")
-frame_progress = 0.7593183
+animation = &"Walk"
+autoplay = "Walk"
+frame_progress = 0.43104893
 
 [node name="Killzone" parent="." unique_id=452488982 instance=ExtResource("2_qi2p4")]
 
@@ -56,7 +60,7 @@ position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_1qqob")
 
 [node name="Left" type="RayCast2D" parent="." unique_id=131509575]
-target_position = Vector2(-15, 0)
+target_position = Vector2(-18, 0)
 
 [node name="Right" type="RayCast2D" parent="." unique_id=1771565902]
-target_position = Vector2(14, 0)
+target_position = Vector2(17, 0)
