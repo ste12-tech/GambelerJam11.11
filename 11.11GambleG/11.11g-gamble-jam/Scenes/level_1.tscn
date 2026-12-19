@@ -311,6 +311,12 @@ theme_override_font_sizes/font_size = 8
 text = "You collected 
 0 Coins"
 
+[node name="11s" type="Timer" parent="GameManeger" unique_id=1406244139]
+wait_time = 11.0
+
+[node name="11m" type="Timer" parent="GameManeger" unique_id=428937377]
+wait_time = 660.0
+
 [node name="coin" parent="." unique_id=1186498743 instance=ExtResource("7_lsmp6")]
 position = Vector2(151, -7)
 
@@ -330,3 +336,6 @@ position = Vector2(1, 114)
 z_index = 1
 scale = Vector2(9.119999, 1)
 shape = SubResource("WorldBoundaryShape2D_1ig2n")
+
+[connection signal="timeout" from="GameManeger/11s" to="GameManeger" method="_on_s_timeout"]
+[connection signal="timeout" from="GameManeger/11m" to="GameManeger" method="_on_m_timeout"]

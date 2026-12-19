@@ -1,13 +1,16 @@
 extends Node
+@onready var _11s: Timer = $"11s"
+@onready var _11m: Timer = $"11m"
 
 @onready var game_maneger: Node = %GameManeger
 @onready var label: Label = $Label
 var score = 0
 ## Called when the node enters the scene tree for the first time.
-#func _ready() -> void:
-	#pass # Replace with function body.
-#
-#
+func _ready() -> void:
+	_11s.start()
+	_11m.start()
+
+
 ## Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta: float) -> void:
 	#pass
@@ -17,3 +20,14 @@ func add_point():
 	print(score)
 	if score == 5:
 		get_tree().change_scene_to_file("res://mainMenu.tscn")
+
+
+
+func _on_s_timeout() -> void:
+	Global.difficulty = Global.difficulty * 1.01
+	_11s.start()
+	
+
+
+func _on_m_timeout() -> void:
+	Global.difficulty = Global.difficulty * 11

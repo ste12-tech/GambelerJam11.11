@@ -1,7 +1,5 @@
 extends Node2D
 
-const speed = 60
-
 var direction = 1
 
 @onready var left: RayCast2D = $Left
@@ -16,5 +14,5 @@ func _process(delta):
 		direction = -1
 		animated_sprite_2d.flip_h = true
 	
-	position.x += speed * direction * delta
+	position.x += Global.difficulty * direction * delta
 	
