@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://bmtbfn32u6r78" path="res://killzone.gd" id="1_3brf5"]
 
 [node name="Killzone" type="Area2D" unique_id=452488982]
+z_index = 1
+collision_layer = 2
 script = ExtResource("1_3brf5")
 
 [node name="Timer" type="Timer" parent="." unique_id=1061606538]

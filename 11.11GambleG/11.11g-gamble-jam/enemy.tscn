@@ -54,13 +54,18 @@ autoplay = "Walk"
 frame_progress = 0.43104893
 
 [node name="Killzone" parent="." unique_id=452488982 instance=ExtResource("2_qi2p4")]
+z_index = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=614924988]
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_1qqob")
 
 [node name="Left" type="RayCast2D" parent="." unique_id=131509575]
+z_index = 5
 target_position = Vector2(-18, 0)
+collision_mask = 3
 
 [node name="Right" type="RayCast2D" parent="." unique_id=1771565902]
+z_index = 5
 target_position = Vector2(17, 0)
+collision_mask = 3

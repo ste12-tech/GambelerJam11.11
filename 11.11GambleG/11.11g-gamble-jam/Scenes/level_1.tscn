@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://b6a02835uv0jd" path="res://Scenes/game_maneger.gd" id="5_evi0p"]
 [ext_resource type="FontFile" uid="uid://dgnfsr16kaf6e" path="res://Assets/fonts/PixelOperator8.ttf" id="6_lsmp6"]
 [ext_resource type="PackedScene" uid="uid://b6wcxkmlvv5fs" path="res://coin.tscn" id="7_lsmp6"]
+[ext_resource type="PackedScene" uid="uid://6junfdmb5u4i" path="res://killzone.tscn" id="8_xrdnt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7p6j4"]
 texture = ExtResource("1_8ffim")
@@ -240,6 +241,9 @@ _data = {
 &"platform": SubResource("Animation_7p6j4")
 }
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1ig2n"]
+distance = -8.0
+
 [node name="Level1" type="Node2D" unique_id=1069223313]
 
 [node name="Holder" type="TileMap" parent="." unique_id=2104143401]
@@ -286,11 +290,11 @@ autoplay = &"platform"
 [node name="Enemy" parent="Enemys" unique_id=885564554 instance=ExtResource("2_7p6j4")]
 position = Vector2(269, 41)
 
-[node name="Enemy2" parent="Enemys" unique_id=131353881 instance=ExtResource("2_7p6j4")]
-position = Vector2(70, -12)
-
 [node name="Enemy3" parent="Enemys" unique_id=1430196434 instance=ExtResource("2_7p6j4")]
 position = Vector2(-94, 39)
+
+[node name="Enemy4" parent="Enemys" unique_id=1822612824 instance=ExtResource("2_7p6j4")]
+position = Vector2(-9, 39)
 
 [node name="GameManeger" type="Node" parent="." unique_id=965404355]
 unique_name_in_owner = true
@@ -318,3 +322,11 @@ position = Vector2(131, -70)
 
 [node name="coin4" parent="." unique_id=2133105666 instance=ExtResource("7_lsmp6")]
 position = Vector2(-55, -37)
+
+[node name="Killzone" parent="." unique_id=452488982 instance=ExtResource("8_xrdnt")]
+position = Vector2(1, 114)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=2044028512]
+z_index = 1
+scale = Vector2(9.119999, 1)
+shape = SubResource("WorldBoundaryShape2D_1ig2n")

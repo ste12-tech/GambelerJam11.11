@@ -4,7 +4,7 @@ extends Area2D
 
 
 
-func _on_body_entered(body: Node2D) -> void:
+func _on_body_entered(body: Node2D):
 	game_maneger.add_point()
 	queue_free()
-	print("Working")
+	

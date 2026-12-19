@@ -1,6 +1,6 @@
 extends Node2D
 
-const speed = 30
+const speed = 60
 
 var direction = 1
 
@@ -15,5 +15,6 @@ func _process(delta):
 	if right.is_colliding():
 		direction = -1
 		animated_sprite_2d.flip_h = true
-	animated_sprite_2d.position.x += speed * direction * delta
+	
+	position.x += speed * direction * delta
 	
