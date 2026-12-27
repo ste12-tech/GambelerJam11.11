@@ -1,5 +1,7 @@
 # GambelerJam11.11
-Infinitely long game which gets 1.1 X harder every 11 seconds and 11 x harder every 11 minutes
+This game is a 1 level game with collectables and enemys where you have 3 lives and the enemy takes one everytime you enter its hitbox
+but the water will kill you instantly taking all 3 of your lives instatntly. the player uses asd and has double jump. there are moving platforms and you requrie 4 coins to complete the game.
+but every 11 seconds the games difficulty increases by 10 % and every 11 minutes the games difficulty increases by 1100 % 
 
 All assets in the pack have been repackaged and many have been modified by Brackeys.
 
