@@ -12,6 +12,8 @@ var offset = Vector2(-8, 0)
 var offset2 = Vector2(-8, 4)
 var offset3 = Vector2(-8, 8)
 
+func _ready() -> void:
+	print(get_tree())
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
@@ -53,6 +55,9 @@ func _physics_process(delta: float) -> void:
 			animations.play("Run")
 	else:
 		animations.play("Jump")
+		
+	if Input.is_action_just_pressed("Pause"):
+		pause()
 
 	if direction:
 		velocity.x = direction * SPEED
@@ -61,3 +66,13 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	move_and_slide()
+	
+
+func pause() -> void:
+	var tree = get_tree()
+
+	if tree != null:
+		print("Changing scene...")
+		tree.call_deferred("change_scene_to_file", "res://mainMenu.tscn")
+	else:
+		print("Scene tree is NULL!")
