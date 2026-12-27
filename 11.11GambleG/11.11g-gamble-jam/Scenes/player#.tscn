@@ -308,6 +308,7 @@ scale = Vector2(0.75, 0.75)
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1070683875]
 collision_layer = 2
+collision_mask = 13
 script = ExtResource("1_vqf6e")
 
 [node name="Animations" type="AnimatedSprite2D" parent="Player" unique_id=2025939348]
@@ -315,7 +316,7 @@ sprite_frames = SubResource("SpriteFrames_1ig2n")
 animation = &"Run"
 autoplay = "Run"
 
-[node name="HitBox" type="CollisionShape2D" parent="Player" unique_id=1219303969]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1219303969]
 position = Vector2(-0.49999943, 2.4999995)
 rotation = -3.1415925
 scale = Vector2(1.0423844, -1.5471181)

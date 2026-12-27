@@ -20,11 +20,12 @@ func add_point():
 	print(score)
 	if score == 5:
 		get_tree().change_scene_to_file("res://mainMenu.tscn")
+		Global.level += 1
 
 
 
 func _on_s_timeout() -> void:
-	Global.difficulty = Global.difficulty * 1.01
+	Global.difficulty = Global.difficulty * 1.1
 	_11s.start()
 	
 

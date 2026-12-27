@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bt6174jm0183h" path="res://Assets/Assets/slime_green.png" id="1_4gyqm"]
 [ext_resource type="Script" uid="uid://d3p0ou3jbfj8h" path="res://enemy.gd" id="1_qi2p4"]
 [ext_resource type="PackedScene" uid="uid://6junfdmb5u4i" path="res://killzone.tscn" id="2_qi2p4"]
+[ext_resource type="AudioStream" uid="uid://dudn3kt8aseqr" path="res://Assets/SoundEffects/coin.wav" id="4_iifgy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iifgy"]
 atlas = ExtResource("1_4gyqm")
@@ -63,9 +64,10 @@ shape = SubResource("RectangleShape2D_1qqob")
 [node name="Left" type="RayCast2D" parent="." unique_id=131509575]
 z_index = 5
 target_position = Vector2(-18, 0)
-collision_mask = 3
 
 [node name="Right" type="RayCast2D" parent="." unique_id=1771565902]
 z_index = 5
 target_position = Vector2(17, 0)
-collision_mask = 3
+
+[node name="CoinSound" type="AudioStreamPlayer2D" parent="." unique_id=533880383]
+stream = ExtResource("4_iifgy")
